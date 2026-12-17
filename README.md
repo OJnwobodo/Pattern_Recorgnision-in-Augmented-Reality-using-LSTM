@@ -21,7 +21,7 @@ Gaze, head and hand signals from 55 participants were recorded with Microsoft Ho
     AR_DATA=InteractionEvents-Dataset.csv AR_LATER=InteractionEvents-Prediction-UnseenData-Dataset.csv \
       jupyter nbconvert --to notebook --execute AR_biometrics_analysis.ipynb
 
-With `RUN_TRAINING = False` (first code cell), the saved outputs are loaded and all tables and figures are regenerated in about a minute; Section 15 checks that every LSTM checkpoint reproduces its reported predictions. With `RUN_TRAINING = True`, all models are retrained (about 5 h on a 2-core CPU).
+With `RUN_TRAINING = False` (first code cell), the saved outputs are loaded and all tables and figures are regenerated in about a minute; Section 15 of the analysis notebook verifies 33 LSTM checkpoints. The supplementary script verifies the 28 additional held-out-session checkpoints, bringing the total to 61. With `RUN_TRAINING = True`, all models are retrained (about 5 h on a 2-core CPU).
 
 The five-seed held-out-session LSTM result is produced by the supplementary script, run from the repository folder:
 
