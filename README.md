@@ -12,7 +12,7 @@ Gaze, head and hand signals from 55 participants were recorded with Microsoft Ho
 - `predictions/`: saved outputs of all fitted models (`.npz`)
 - `tables/lstm_heldout_per_seed.csv`: per-seed held-out-session LSTM accuracy
 - **Release:** the weights of all 61 trained LSTM models in two archives; unpack both into `predictions/`
-  - `AR_biometrics_lstm_checkpoints.zip`: the original 33 checkpoints, verified by the notebook
+   - `AR_biometrics_lstm_checkpoints.zip`: 33 LSTM checkpoints verified by the analysis notebook
   - `AR_biometrics_lstm_heldout_checkpoints_s43-46.zip`: 28 additional held-out-session checkpoints (seeds 43–46, 7 folds each), verified by the supplementary script
 - `ProjectCode_*`: Unity scripts of the data-collection application
 
